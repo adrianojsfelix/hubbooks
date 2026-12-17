@@ -775,3 +775,10 @@ body:has(#reader:not([hidden])) #toasts { bottom: calc(76px + env(safe-area-inse
 }
 a.btn, a.linkish, a.icon-btn { text-decoration: none; color: inherit; }
 a.linkish { color: var(--primary); }
+
+/* Botão para voltar à Home Room */
+.home-room { display: inline-flex; align-items: center; gap: 4px; height: 40px; padding: 0 12px 0 6px; border-radius: 999px; background: var(--surface-2); color: var(--text); font-weight: 600; font-size: 14px; text-decoration: none; flex: none; }
+.home-room:hover { background: var(--surface-3); }
+.home-room svg { width: 20px; height: 20px; fill: currentColor; }
+.home-room:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+@media (max-width: 640px) { .home-room span { display: none; } .home-room { width: 40px; padding: 0; justify-content: center; } }
